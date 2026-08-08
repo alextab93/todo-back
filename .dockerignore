@@ -1,0 +1,9 @@
+.git
+.ai-workspace
+node_modules
+javascript
+*.s9pk
+log/*
+tmp/*
+storage/*
+test
