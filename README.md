@@ -38,6 +38,8 @@ make x86
 
 The resulting `todo-back_x86_64.s9pk` can be uploaded from StartOS under **System → Sideload Service**.
 
+Gitea Actions builds an artifact for each push to `main`. A matching StartOS extended-SemVer tag, such as `v0.2.0_0` for package version `0.2.0:0`, additionally installs the package through the configured Gitea runner. See `.ai-workspace/UPDATING.md` for the release policy and runner requirements.
+
 ## Status
 
 This is an unauthenticated MVP intended for sideload testing on a trusted network. Add authentication before exposing its interface beyond trusted gateways.
