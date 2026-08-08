@@ -68,7 +68,10 @@ export const main = sdk.setupMain(async ({ effects }) => {
               databaseName,
             ],
             postgresSub,
-            { errorMessage: i18n('The database is not ready') },
+            {
+              errorMessage: i18n('The database is not ready'),
+              message: () => i18n('The database is ready'),
+            },
           ),
       },
       requires: [],
